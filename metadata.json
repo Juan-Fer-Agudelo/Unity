@@ -1,0 +1,6 @@
+{
+  "name": "Núcleo Solaris",
+  "description": "Juego de acción y plataformas en 3D para navegador con exportación completa de scripts C# para Unity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
